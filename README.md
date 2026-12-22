@@ -119,4 +119,4 @@ Copy `backend/.env.example` to `backend/.env` to configure optional services:
 - All financial calculations (interest, fees, instalments, schedules) are executed deterministically on the backend—never by an LLM.
 - Never requests or stores UPI PINs, OTPs, or banking passwords.
 - Requires explicit user consent before submitting any simulated application, with all consents logged in `consent_logs`.
-- Role-based authorization enforced on `/api/admin/*` endpoints.
+- Role-based authorization enforced on `/api/admin/*` endpoints...
